@@ -4,7 +4,7 @@ PowerShell or terminal. If you have no idea what that means I recommend
 reading [this chapter in my Python
 tutorial](https://github.com/Akuli/python-tutorial/blob/master/basics/installing-python.md).
 
-# Installing Porcupine
+## Installing Porcupine
 
 Python comes with a package installing program called pip, and
 installing porcupine with it is easy. If you are using Windows, open a
@@ -27,7 +27,7 @@ Windows, run this command on a PowerShell:
 
 If something didn't work, [see below](#common-problems).
 
-# Uninstalling Porcupine
+## Uninstalling Porcupine
 
 If you don't like Porcupine, please [tell me
 why](https://github.com/Akuli/porcupine/issues/new) so I can make it
@@ -42,7 +42,7 @@ And here's a command for other operating systems:
 
     python3 -m pip uninstall porcupine
 
-# Common problems
+## Common problems
 
 Usually installing Porcupine goes smoothly, but sometimes things don't
 work. Here are some of the problems you may get and instructions for
