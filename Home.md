@@ -1,3 +1,4 @@
 # Welcome to Porcupine Wiki!
 
-The wiki is not ready yet. I'll add here instructions for using Porcupine later.
+This wiki is far from done, but it already contains some useful
+information. There's a list of all pages at right.
