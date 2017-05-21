@@ -25,7 +25,11 @@ Windows, run this command on a PowerShell:
 
     pyw -m porcupine
 
-If something didn't work, [see below](#common-problems).
+If not, run this command instead:
+
+    python3 -m porcupine &
+
+You can close the PowerShell or terminal after starting Porcupine.
 
 ## Uninstalling Porcupine
 
@@ -48,11 +52,6 @@ Usually installing Porcupine goes smoothly, but sometimes things don't
 work. Here are some of the problems you may get and instructions for
 solving them:
 
-### "HTTP error 404 while getting blablabla"
-
-Make sure that you entered the command exactly like in these
-instructions. You can also copy and paste it.
-
 ### "No module named pip", "No module named tkinter" or "No module named setuptools"
 
 If you get these errors on Windows or Mac OSX, try removing Python and
@@ -66,6 +65,11 @@ this command on a terminal if you are using a Debian-based distro, like
 Mint or Ubuntu:
 
     sudo apt install python3-pip python3-tk python3-setuptools
+
+### "HTTP error 404 while getting blablabla"
+
+Make sure that you entered the command exactly like in these
+instructions. You can also copy and paste it.
 
 ### "Porcupine requires Python 3.3 or newer"
 
