@@ -1,4 +1,4 @@
-You have probably [installed Porcupine](Installing Porcupine.md). Let's
+You have probably [[installed Porcupine|Installing Porcupine]]. Let's
 learn to use it!
 
 ## Hello World!
