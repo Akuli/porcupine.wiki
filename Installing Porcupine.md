@@ -1,13 +1,14 @@
-# Installing Porcupine
-
-Start by making sure that you have Python installed and you know how to
-run it on a PowerShell or command prompt. I have written about these
-things [in this
+These instructions will help you get Porcupine up and running. You need
+to have Python installed and you need to know how to run it on a
+PowerShell or terminal. If you have no idea what that means I recommend
+reading [this chapter in my Python
 tutorial](https://github.com/Akuli/python-tutorial/blob/master/basics/installing-python.md).
 
-Python comes with a package installing program called pip, and we'll use
-that to download and install Porcupine. It's really easy. If you are
-using Windows, open a PowerShell, and run this command on it:
+# Installing Porcupine
+
+Python comes with a package installing program called pip, and
+installing porcupine with it is easy. If you are using Windows, open a
+PowerShell (but don't run Python yet), and run this command:
 
     py -m pip install --user https://github.com/Akuli/porcupine/archive/master.zip
 
@@ -16,13 +17,15 @@ this command on a terminal instead:
 
     python3 -m pip install --user https://github.com/Akuli/porcupine/archive/master.zip
 
-Now pip will display some information about what it's doing and soon
+Next pip will display some information about what it's doing and soon
 you'll have Porcupine installed and ready to go. Great! :)
 
 Now you can run Porcupine a lot like we just ran pip. If you're using
 Windows, run this command on a PowerShell:
 
     pyw -m porcupine
+
+If something didn't work, [see below](#common-problems).
 
 ## Uninstalling Porcupine
 
