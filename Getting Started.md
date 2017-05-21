@@ -8,14 +8,7 @@ roughly like this:
 
 ![Porcupine after starting it.](images/just-started.png)
 
-That's something most other editors don't have. You haven't done
-anything yet, and the editor already greets you in a friendly way and
-tells you how to use it.
-
-Let's start by pressing Ctrl+N like the welcome message suggest. We'll
-get something like this:
-
-Let's write some code into it:
+Let's press Ctrl+N like the welcome message suggest and write some code:
 
 ![The Hello World program in Porcupine.](images/some-code.png)
 
@@ -32,7 +25,7 @@ will just save it without asking anything.
 
 Let's run our code by pressing F5:
 
-![The Hello World program in the terminal.](images/some-code.png)
+![The Hello World program in the terminal.](images/hello-terminal.png)
 
 Running things in a terminal like this is not actually my idea, I
 borrowed it from an editor called [Geany](http://geany.org/).
@@ -44,8 +37,8 @@ a new file, it looked like this:
 
 ![New file in Porcupine.](images/new-file.png)
 
-There are many things to pay attention to here. Why is there a number 1
-at left? What's the red line at right?
+There are some things that you can pay attention to here. Why is there a
+number 1 at left? What's the red line at right?
 
 If you enter code with more lines, you'll get more numbers at left. The
 reason is that if you show your code to somebody they might say
