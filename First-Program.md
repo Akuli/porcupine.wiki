@@ -3,8 +3,8 @@ Let's learn to use it!
 
 ## Hello World!
 
-When you start Porcupine (as described in the installing page), it looks
-roughly like this:
+When you [[start Porcupine|Installing and running Porcupine#Running-Porcupine]],
+it looks roughly like this:
 
 ![Porcupine after starting it.](images/just-started.png)
 
