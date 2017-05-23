@@ -1,5 +1,5 @@
-# List of Contents
+# Getting Started
 
-## Getting Started
 [[Installing and running Porcupine]]
+
 [[First Program]]
