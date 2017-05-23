@@ -1,5 +1,5 @@
-You have probably [[installed Porcupine|Installing Porcupine]]. Let's
-learn to use it!
+You have probably [[installed Porcupine|Installing and running Porcupine]].
+Let's learn to use it!
 
 ## Hello World!
 
