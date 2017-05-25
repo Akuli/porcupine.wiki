@@ -20,6 +20,8 @@ this command on a terminal instead:
 Next pip will display some information about what it's doing and soon
 you'll have Porcupine installed and ready to go. Great! :)
 
+See [Common problems](#Common-problems) if the commands don't work.
+
 ## Running Porcupine
 
 Now you can run Porcupine a lot like we just ran pip. If you're using
