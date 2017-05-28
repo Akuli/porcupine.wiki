@@ -90,7 +90,3 @@ want.
 This option is useful for things like renaming variables. For example,
 if you have a variable called `message` and you want to rename it to
 `greeting`, just replace `message` with `greeting` using this option.
-
-### "Porcupine Settings" in the Settings menu
-
-This option doesn't work :( I'll fix it some day.
