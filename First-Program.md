@@ -65,7 +65,7 @@ time.
 
 There are also some buttons in the menus that are especially useful:
 
-### "Free Python chat" in the Help menu and the "Pastebin to" menu
+### "Free Python chat" in the Help menu and the "Share" menu
 
 Unlike the help menus in most other prorams, Porcupine's help menu is
 actually helpful. If you have trouble with Python, just click the "Free
@@ -74,9 +74,9 @@ people who want to help you. All you need is an internet connection.
 
 People helping you often want to see your code. **Don't just paste it to
 the chat** because it would look like an awful mess of multiple messages
-to everyone else. Use the pastebin menu instead, and send the link to
-the chat. It doesn't matter which pastebin button you use, all of them
-are OK.
+to everyone else. Pastebin your code with the Share menu instead, and
+send the link you get to the chat. It doesn't matter which sharing
+button you use, all of them are OK.
 
 ### "Color Themes" in the Settings menu
 
