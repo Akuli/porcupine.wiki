@@ -13,7 +13,7 @@ can add other key combinations that do the same thing.
 Note that Backspace is the key above Enter that most people use for
 deleting text, and it's not the same thing as the Delete (or Del) key.
 
-## Key Cheatsheet
+## The Cheatsheet
 
 Here's a list of useful key combinations. Don't study this list by
 reading it, you'll learn it a lot better if you try these things
