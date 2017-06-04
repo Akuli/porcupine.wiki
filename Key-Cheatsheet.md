@@ -3,15 +3,12 @@ just [[install Porcupine|Installing and running Porcupine]] and
 [[start using it|First Program]]. You can also do handy things to write
 things even faster, and that's what this page is all about.
 
-Start by checking if your keyboard has keys labelled Home, End, Page Up
-and Page Down. Sometimes these keys have abbreviated labels on them, for
-example, my keyboard's Page Down key is labelled PgDn. If your keyboard
-doesn't have all of these keys but you would like to do something with
-them, [let me know](https://github.com/Akuli/porcupine/issues/new) so I
-can add other key combinations that do the same thing.
-
-Note that Backspace is the key above Enter that most people use for
-deleting text, and it's not the same thing as the Delete (or Del) key.
+Start by checking if your keyboard has keys labelled Home, End, Page Up,
+Page Down and Del. Sometimes these keys have abbreviated labels on them,
+for example, my keyboard's Page Down key is labelled PgDn. If your
+keyboard doesn't have all of these keys but you would like to do
+something with them, [let me know](https://github.com/Akuli/porcupine/issues/new)
+so I can add other key combinations that do the same thing.
 
 ## The Cheatsheet
 
