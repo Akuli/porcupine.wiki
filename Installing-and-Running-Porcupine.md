@@ -35,6 +35,22 @@ If not, run this command instead:
 
 You can close the PowerShell or terminal after starting Porcupine.
 
+## Updating Porcupine
+
+If it's been a while since you installed Porcupine I may have added more
+features to it or fixed something annoying. You can update your
+Porcupine to try out the latest features.
+
+Windows command:
+
+    py -m pip install --user --upgrade http://goo.gl/SnlfHw
+
+Linux command:
+
+    python3 -m pip install --user --upgrade http://goo.gl/SnlfHw
+
+Restart Porcupine.
+
 ## Uninstalling Porcupine
 
 If you don't like Porcupine, please [tell me
@@ -70,10 +86,11 @@ Mint or Ubuntu:
 
     sudo apt install python3-pip python3-tk python3-setuptools
 
-### "HTTP error 404 while getting blablabla"
+### "HTTP error something while getting blablabla"
 
-Make sure that you entered the command exactly like in these
-instructions. You can also copy and paste it.
+Make sure that you have an internet connection and you entered the
+command exactly like in these instructions. You can also copy and paste
+it.
 
 If you typed everything correctly but you still get this error, then
 something's wrong with my commands. [Let me
