@@ -96,7 +96,7 @@ If you typed everything correctly but you still get this error, then
 something's wrong with my commands. [Let me
 know](https://github.com/Akuli/porcupine/issues/new) so I can fix them.
 
-### "Porcupine requires Python 3.3 or newer"
+### "Porcupine requires Python 3.4 or newer"
 
 If you are using Windows and your Python is too old, [download the
 latest Python 3 release for
