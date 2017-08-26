@@ -35,6 +35,10 @@ If not, run this command instead:
 
 You can close the PowerShell or terminal after starting Porcupine.
 
+As a handy shortcut, Porcupine should also install a `porcu` command
+that is equivalent to the above commands, so just typing `porcu` may be
+enough depending on how your system is set up.
+
 ## Updating Porcupine
 
 If it's been a while since you installed Porcupine I may have added more
