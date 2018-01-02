@@ -24,20 +24,24 @@ See [Common problems](#common-problems) if the commands don't work.
 
 ## Running Porcupine
 
-Now you can run Porcupine a lot like we just ran pip. If you're using
-Windows, run this command on a PowerShell:
+Type this command to PowerShell if you use Windows or a terminal if you
+use something else:
 
-    pyw -m porcupine
+    porcu
 
-If not, run this command instead:
+Porcupine should run. If the above command doesn't work, try this if
+you are using Windows...
 
-    python3 -m porcupine &
+    py -m porcupine
 
-You can close the PowerShell or terminal after starting Porcupine.
+...or this if you are not.
 
-As a handy shortcut, Porcupine should also install a `porcu` command
-that is equivalent to the above commands, so just typing `porcu` may be
-enough depending on how your system is set up.
+    python3 -m porcupine
+
+If you want to start Porcupine without having to keep a terminal or
+command prompt opened all the time, just use `pyw` instead of `py` on
+Windows or add a `&` at the end of the command on other operating
+systems.
 
 ## Updating Porcupine
 
@@ -54,6 +58,11 @@ Linux command:
     python3 -m pip install --user --upgrade http://goo.gl/SnlfHw
 
 Restart Porcupine.
+
+If syntax highlighting doesn't work after the update, delete
+[filetypes.ini](https://akuli.github.io/porcupine/filetypes.html) and
+restart Porcupine. Old Porcupines don't create a `pygments_lexer` entry
+in the manual
 
 ## Uninstalling Porcupine
 
@@ -115,3 +124,22 @@ you typed `python3` instead of just `python`.
 If you get this error on Linux and you are sure that you typed `python3`
 instead of `python`, your operating system is very old and you need to
 update it.
+
+### Syntax highlighting doesn't work!
+
+Currently the syntax highlighter doesn't work at all on Windows! :/ I
+know this sucks, and hopefully I'll fix it soon.
+
+If you are not using Windows and syntax highlighting broke when you
+updated Porcupine, delete your
+[filetypes.ini](https://akuli.github.io/porcupine/filetypes.html) and
+restart Porcupine. This way Porcupine replaces your `filetypes.ini` with
+its default `filetypes.ini`. Some filetype related stuff changed in
+Porcupine 0.58.0, and configuration files for older Porcupines don't
+tell new Porcupines to actually highlight smoething.
+
+### My problem is not listed here!
+
+[Click here](https://github.com/Akuli/porcupine/issues) to check if
+someone else is having the same problem. You can also create a new issue
+if you don't find the problem anywhere.
