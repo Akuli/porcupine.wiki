@@ -10,12 +10,12 @@ Python comes with a package installing program called pip, and
 installing porcupine with it is easy. If you are using Windows, open a
 PowerShell (but don't run Python yet), and run this command:
 
-    py -m pip install --user http://goo.gl/SnlfHw
+    py -m pip install --user https://github.com/Akuli/porcupine/archive/master.zip
 
 On most other operating systems, like Linux and Mac OSX, you can run
 this command on a terminal instead:
 
-    python3 -m pip install --user http://goo.gl/SnlfHw
+    python3 -m pip install --user https://github.com/Akuli/porcupine/archive/master.zip
 
 Next pip will display some information about what it's doing and soon
 you'll have Porcupine installed and ready to go. Great! :)
@@ -51,11 +51,11 @@ Porcupine to try out the latest features.
 
 Windows command:
 
-    py -m pip install --user --upgrade http://goo.gl/SnlfHw
+    py -m pip install --user --upgrade https://github.com/Akuli/porcupine/archive/master.zip
 
 Linux command:
 
-    python3 -m pip install --user --upgrade http://goo.gl/SnlfHw
+    python3 -m pip install --user --upgrade https://github.com/Akuli/porcupine/archive/master.zip
 
 Restart Porcupine.
 
