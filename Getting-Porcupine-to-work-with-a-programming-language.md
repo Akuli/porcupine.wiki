@@ -1,5 +1,5 @@
 People often ask whether Porcupine supports a programming language X.
-This file lists all the things that you may want to do for using Porcupine with a programming language.
+This page lists all the things that you may want to do for using Porcupine with a programming language.
 
 Feel free to [create an issue on GitHub](https://github.com/Akuli/porcupine/issues/new)
 if you get any issues with following this guide.
