@@ -46,7 +46,7 @@ Porcupine supports that by letting you specify `shebang_regex`.
 For example, this line is in the default Python configuration:
 
 ```ini
-shebang_regex = python(\d(\.\d)?)?$
+shebang_regex = python(\\d(\\.\\d)?)?$
 ```
 
 This matches any files whose first line ends with either `python`, `pythonX` or `pythonX.Y`,
