@@ -8,8 +8,7 @@ if you get any issues with following this guide.
 ## How to edit filetypes.toml
 
 `filetypes.toml` is Porcupine's configuration file for programming language specific settings.
-Click the *Edit* menu and choose *Porcupine Settings*.
-Then go to the *File Types* tab and click *Edit filetypes.toml*.
+You can find it in the *Config Files* section of the *Settings* menu at top.
 You need to save your `filetypes.toml` and restart Porcupine to see the changes being applied.
 
 Your `filetypes.toml` should contain a URL pointing to Porcupine's default `default_filetypes.toml`.
