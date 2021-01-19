@@ -28,22 +28,8 @@ things printed on the terminal or command prompt.
 
 If it's been a while since you installed Porcupine I may have added more
 features to it or fixed something annoying. You can update your
-Porcupine to try out the latest features.
-
-Windows command:
-
-    py -m pip install --upgrade https://github.com/Akuli/porcupine/archive/master.zip
-
-The command for other operating systems:
-
-    python3 -m pip install --upgrade https://github.com/Akuli/porcupine/archive/master.zip
-
-Restart Porcupine.
-
-If syntax highlighting doesn't work after the update, delete
-[filetypes.ini](https://akuli.github.io/porcupine/filetypes.html) and
-restart Porcupine. Old Porcupines don't create a `pygments_lexer` entry
-in the manual
+Porcupine to try out the latest features by running the installing command again.
+Restart Porcupine after the update.
 
 ## Uninstalling Porcupine
 
