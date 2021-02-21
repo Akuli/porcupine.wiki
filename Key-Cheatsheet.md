@@ -14,10 +14,9 @@ so I can add other key combinations that do the same thing.
 
 Here's a list of useful key combinations. Don't study this list by
 reading it, you'll learn it a lot better if you try these things
-yourself.
+yourself. On Mac, use the Command key instead of Control.
 
-[comment]: # (this table has really long lines, fortunately there's no)
-[comment]: # (style guide for writing markdown :D)
+[comment]: # (this table has really long lines, fortunately there's no style guide for writing markdown :D)
 
 | Key Combination           | Without Control                   | With Control                                  | With Control and Shift                |
 |---------------------------|-----------------------------------|-----------------------------------------------|---------------------------------------|
