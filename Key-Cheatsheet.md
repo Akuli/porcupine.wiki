@@ -18,14 +18,14 @@ yourself. On Mac, use the Command key instead of Control.
 
 [comment]: # (this table has really long lines, fortunately there's no style guide for writing markdown :D)
 
-| Key Combination           | Without Control                   | With Control                                  | With Control and Shift                |
-|---------------------------|-----------------------------------|-----------------------------------------------|---------------------------------------|
-| Arrow keys left and right | Move one character at a time      | Move word by word                             |                                       |
-| Arrow keys up and down    | Move to previous or next line     | Move to next empty line                       |                                       |
-| Enter                     | New line                          | New line, trailing whitespace not stripped    |                                       |
-| Backspace                 | Delete character before cursor    | Delete the word before the cursor             | Delete from line beginning to cursor  |
-| Del                       | Delete character after cursor     | Delete word after cursor                      | Delete from cursor to line end        |
-| Home                      | Go to beginning of line           | Go to beginning of the whole file             |                                       |
-| End                       | Go to end of line                 | Go to end of file                             |                                       |
-| Page Up                   | Scroll up a screenful at a time   |                                               |                                       |
-| Page Down                 | Scroll down a screenful           |                                               |                                       |
+| Key Combination           | Without Control or Alt            | With Control                                  | With Control and Shift                | With Alt                                          |
+|---------------------------|-----------------------------------|-----------------------------------------------|---------------------------------------|---------------------------------------------------|
+| Arrow keys left and right | Move one character at a time      | Move word by word                             |                                       |                                                   |
+| Arrow keys up and down    | Move to previous or next line     | Move to next empty line                       |                                       |                                                   |
+| Enter                     | New line                          | New line, don't auto-indent                   |                                       | New line, with same indentation as prevoius line  |
+| Backspace                 | Delete character before cursor    | Delete the word before the cursor             | Delete from line beginning to cursor  |                                                   |
+| Del                       | Delete character after cursor     | Delete word after cursor                      | Delete from cursor to line end        |                                                   |
+| Home                      | Go to beginning of line           | Go to beginning of the whole file             |                                       |                                                   |
+| End                       | Go to end of line                 | Go to end of file                             |                                       |                                                   |
+| Page Up                   | Scroll up a screenful at a time   |                                               |                                       |                                                   |
+| Page Down                 | Scroll down a screenful           |                                               |                                       |                                                   |
