@@ -54,8 +54,8 @@ that I use, so here's the configuration required for that (from `default_filetyp
 langserver = {command = "pyls", language_id = "python"}
 ```
 
-Set `langserver_command` to whatever command you want, specifying absolute paths as necessary.
-The comments in `default_filetypes.toml` explain which values are valid for `langserver_language_id`.
+Set `command` to whatever command you want, specifying absolute paths as necessary.
+The comments in `default_filetypes.toml` explain which values are valid for `language_id`.
 
 Each langserver uses either stdio (also known as stdin and stdout)
 or a TCP socket listening on localhost.
