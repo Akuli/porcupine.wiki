@@ -6,4 +6,4 @@
 
 [[Key Cheatsheet]]
 
-[[Working with projects.md]]
+[[Working with projects]]
