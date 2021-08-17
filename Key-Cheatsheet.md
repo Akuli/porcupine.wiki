@@ -1,5 +1,5 @@
 Porcupine behaves a lot like other text editing programs, so you can
-just [[install Porcupine|Installing and running Porcupine]] and
+just [install Porcupine](https://github.com/Akuli/porcupine/#installing-porcupine) and
 [[start using it|First Program]]. You can also do handy things to write
 things even faster, and that's what this page is all about.
 
@@ -29,3 +29,5 @@ yourself. On Mac, use the Command key instead of Control.
 | End                       | Go to end of line                 | Go to end of file                             |                                       |                                                   |
 | Page Up                   | Scroll up a screenful at a time   |                                               |                                       |                                                   |
 | Page Down                 | Scroll down a screenful           |                                               |                                       |                                                   |
+
+You can see many more key combinations by exploring the menu bar at top.
