@@ -1,9 +1,9 @@
-You have probably [[installed Porcupine|Installing and running Porcupine]].
+You have probably [installed Porcupine](https://github.com/Akuli/porcupine/#installing-porcupine).
 Let's learn to use it!
 
 ## Hello World!
 
-When you [[start Porcupine|Installing and running Porcupine#Running-Porcupine]],
+When you start Porcupine,
 it looks roughly like this:
 
 ![Porcupine after starting it.](images/just-started.png)
