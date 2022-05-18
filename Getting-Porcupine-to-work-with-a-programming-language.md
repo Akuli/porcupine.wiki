@@ -45,87 +45,50 @@ I don't have any more detailed instructions, because this depends a lot on which
 Search the internet.
 
 When the langserver is installed, you should be able to invoke it from the terminal or command prompt with some command.
-For example, typing `pyls` on the terminal starts the
+For example, running `pyls` on the terminal starts the
 [Python language server](https://github.com/palantir/python-language-server)
-that I use, so here's the configuration required for that (from `default_filetypes.toml`):
+that Porcupine uses by default with Python.
+Running `pyls --verbose` does the same, but also prints some information about what's happening.
+Here's the configuration required for that:
 
 ```toml
-[Python]
-langserver = {command = "pyls", language_id = "python"}
+[Python.langserver]
+command = "pyls"
+language_id = "python"
 ```
 
 Set `command` to whatever command you want, specifying absolute paths as necessary.
 The comments in `default_filetypes.toml` explain which values are valid for `language_id`.
 
-Each langserver uses either stdio (also known as stdin and stdout)
-or a TCP socket listening on localhost.
-Some langservers have an option to choose this;
-for example, `pyls --tcp` uses a TCP socket but just `pyls` uses stdio.
-If it's possible to run the langserver with stdio, then I recommend doing that
-because configuring it should be as easy as the `pyls` example above.
+For `pyls` specifically, the actual configuration in `filetypes.toml` is more complicated, but you don't need to care about that.
 
-If the langserver needs to be used with a TCP socket for whatever reason, then
-you need to configure Porcupine to use TCP as well.
-This is done by telling Porcupine which TCP port number the langserver uses.
-You can often figure this out by launching the langserver on the terminal
-(and interrupting it with Ctrl+C).
-This is the case with [javascript-typescript-langserver](https://github.com/sourcegraph/javascript-typescript-langserver), for example:
-
-```
-$ node /path/to/javascript-typescript-langserver/lib/language-server.js
-DEBUG Spawning 2 workers
-DEBUG Worker 1 (PID 7908) online
-DEBUG Worker 2 (PID 7910) online
-INFO  Listening for incoming LSP connections on 2089
-INFO  Listening for incoming LSP connections on 2089
-```
-
-Here the port being used is 2089, so the `filetypes.toml` configuration should look like this:
-
-```toml
-[JavaScript]
-langserver = {command = "node /path/to/javascript-typescript-langserver/lib/language-server.js", language_id = "javascript", port = 2089}
-```
-
-Or with somewhat more readable syntax:
-
-```toml
-[JavaScript.langserver]
-command = "node /path/to/javascript-typescript-langserver/lib/language-server.js"
-language_id = "javascript"
-port = 2089
-```
-
-Sometimes you need to tell the langserver to be `--verbose` for getting the port.
-For example, `pyls` invoked with `--tcp` works like that:
-
-```
-$ pyls --tcp
-(no output, Ctrl+C interrupt gives an error message)
-$ pyls --tcp --verbose
-2020-07-09 17:59:54,752 UTC - INFO - pyls.python_ls - Serving PythonLanguageServer on (127.0.0.1, 2087)
-```
-
-The port number is 2087, at the end of the last line, so
-this is the configuration you need for using `pyls` with TCP
-(but it's easier to use it with stdio as shown above):
-
-```toml
-[Python]
-langserver = {command = "pyls --tcp", language_id = "python", port = 2089}
-```
+Most langservers use stdin and stdout to communicate with the editor.
+Some langservers instead use a TCP socket listening on localhost.
+For example, `pyls --tcp` uses a TCP socket but just `pyls` uses stdin and stdout.
+**Porcupine does not support connecting to a langserver with TCP**,
+because it would be more work to configure and leads to a subtle bug.
+In fact, Porcupine used to support connecting with TCP, but nobody used that feature.
+If you need to use a langserver that only supports TCP for some reason, please create an issue.
 
 
 ## Debugging
 
 If your `filetypes.toml` contains something invalid, then Porcupine will print a
 warning message to the terminal or command prompt and start normally.
-To run porcupine from Windows command prompt, use `py -m porcupine`.
-On other operating systems, run `python3 -m porcupine` on a terminal.
-Everything printed to the terminal also goes to Porcupine's log file, even when Porcupine is not started from a terminal.
-(TODO: explain where log files are)
+But to see those messages, you will need to run Porcupine from a command prompt or terminal.
 
-To get even more output, add `--verbose` (or `-v` for short) to the end of the Porcupine command.
+If you are not using Windows, or you did a development install on Windows,
+you probably run Porcupine from the terminal every time.
+If you are using Windows and you installed Porcupine by downloading an installer from the releases page,
+running Porcupine from a terminal might be a bit tricky,
+and you should just ask me to help by creating an issue.
+
+To get even more output, add `--verbose-logger=porcupine.plugins.langserver`
+to the end of the Porcupine command.
+
+Everything printed to the terminal also goes to Porcupine's log file,
+even when Porcupine is not started from a terminal.
+(TODO: explain where log files are)
 
 If you want to reset all changes you have done to your `filetypes.toml`, just delete it
 and restart Porcupine. It will create a new `filetypes.toml`.
